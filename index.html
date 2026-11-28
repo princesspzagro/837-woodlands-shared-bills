@@ -135,9 +135,9 @@ function renderSettlement(){
  const otherShared=shared.filter(e=>e.item!=="Monthly rent"&&!e.item.startsWith("PUB bill"));
  const otherTotal=sum(otherShared);
  const equalExact=otherTotal/5;
- const shareAdjust={Aaron:0,Badette:0,Gelo:.01,Princess:.01,Roel:0};
+ const shareAdjust={Aaron:0,Badette:0,Gelo:0,Princess:0,Roel:0};
  const share={};
- people.forEach(p=>share[p]=rent*weights[p]+pubShares[p]+equalExact+shareAdjust[p]);
+ people.forEach(p=>share[p]=rent*weights[p]+pubShares[p]+equalExact);
  const sharedPaid=Object.fromEntries(people.map(p=>[p,sum(shared.filter(e=>e.payer===p))]));
  const personalOwed=Object.fromEntries(people.map(p=>[p,sum(personal.filter(e=>e.beneficiary===p))]));
  const finalDue={};
