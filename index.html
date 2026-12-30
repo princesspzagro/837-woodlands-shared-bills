@@ -29,15 +29,15 @@ details{border:1px solid var(--line);border-radius:14px;margin-top:9px;backgroun
 <body>
 <header><div class="wrap">
 <div class="eyebrow">837 Woodlands St 82 · Shared household</div>
-<div class="headline"><div><h1>December bills, guys! 🧾</h1><p class="sub">December 2026 fixed bills are ready. Check your amount to transfer to Sir Roel. Rent, PUB and Wi-Fi muna — groceries and birthday receipts are on hold until after New Year.</p></div><span class="tag">DECEMBER 2026</span></div>
+<div class="headline"><div><h1>December bills, guys! 🧾</h1><p class="sub">December 2026 bills are ready. Rent, PUB and Wi-Fi are listed separately from shared groceries. Birthday expenses remain separate and are not included.</p></div><span class="tag">DECEMBER 2026</span></div>
 <div class="actions"><button onclick="window.print()">Print / Save as PDF</button><button class="secondary" onclick="downloadCSV()">Download payment CSV</button></div>
 </div></header>
 <main class="wrap">
 <section class="cards">
-<div class="card"><div class="metric-label">Total fixed bills</div><div class="metric">S$3,900.27</div><div class="metric-note">Rent + PUB + Wi-Fi</div></div>
-<div class="card"><div class="metric-label">To collect from housemates</div><div class="metric">S$3,404.34</div><div class="metric-note">Payable to Sir Roel</div></div>
+<div class="card"><div class="metric-label">Fixed bills + groceries</div><div class="metric">S$4,128.51</div><div class="metric-note">Rent, PUB, Wi-Fi + groceries</div></div>
+<div class="card"><div class="metric-label">To collect from housemates</div><div class="metric">S$3,580.14</div><div class="metric-note">Includes grocery reimbursement to Roel</div></div>
 <div class="card"><div class="metric-label">PUB bill</div><div class="metric">S$470.28</div><div class="metric-note">20 Nov–18 Dec 2026</div></div>
-<div class="card"><div class="metric-label">Housemates included</div><div class="metric">5 + 2</div><div class="metric-note">Two Aaron visitors count for PUB only</div></div>
+<div class="card"><div class="metric-label">Grocery share</div><div class="metric">S$45.65</div><div class="metric-note">Per housemate, divided by 5</div></div>
 </section>
 <section class="banner"><div><div class="eyebrow">Team 837 · 😄</div><h2>May bill na? Malapit na ang sahod! 💸</h2><div class="small">Konting kembot na lang — settle na natin nang malinaw.</div></div><div class="sticker">Sahod loading…<br>⏳💸</div></section>
 
@@ -45,13 +45,13 @@ details{border:1px solid var(--line);border-radius:14px;margin-top:9px;backgroun
 <h2 style="font-size:1.45rem">💸 Magkano ang babayaran kay Sir Roel?</h2>
 <p class="muted small">Tap a name to view the detailed computation. Roel's own share is shown for transparency and is not included in the collection total.</p>
 <div class="pay-grid">
-<div class="pay-card"><div class="name">Aaron</div><div class="due">S$1,402.05</div><div class="small">Transfer to Sir Roel</div></div>
-<div class="pay-card"><div class="name">Badette</div><div class="due">S$517.37</div><div class="small">Transfer to Sir Roel</div></div>
-<div class="pay-card"><div class="name">Gelo</div><div class="due">S$967.55</div><div class="small">Transfer to Sir Roel</div></div>
-<div class="pay-card"><div class="name">Princess</div><div class="due">S$517.37</div><div class="small">Transfer to Sir Roel</div></div>
-<div class="pay-card roel"><div class="name">Roel (Sir Roel)</div><div class="due">S$495.93</div><div class="small">Own household share · already paid upfront</div></div>
+<div class="pay-card"><div class="name">Aaron</div><div class="due">S$1,447.70</div><div class="small">Transfer to Sir Roel</div></div>
+<div class="pay-card"><div class="name">Badette</div><div class="due">S$563.02</div><div class="small">Transfer to Sir Roel</div></div>
+<div class="pay-card"><div class="name">Gelo</div><div class="due">S$1,013.20</div><div class="small">Transfer to Sir Roel</div></div>
+<div class="pay-card"><div class="name">Princess</div><div class="due">S$556.22</div><div class="small">Transfer to Sir Roel</div></div>
+<div class="pay-card roel"><div class="name">Roel (Sir Roel)</div><div class="due">S$541.57</div><div class="small">Own household share · already paid upfront</div></div>
 </div>
-<div class="note small" style="margin-top:14px"><b>Total collection from the four housemates: S$3,404.34.</b> Sir Roel paid the fixed bills upfront. Each amount above is the housemate's share to reimburse him.</div>
+<div class="note small" style="margin-top:14px"><b>Total collection from the four housemates: S$3,580.14.</b> This includes S$175.80 grocery reimbursement to Sir Roel. Princess has already paid S$6.80 toward her grocery share, so only S$38.85 of her grocery share is added to her amount due.</div>
 </section>
 
 <section class="section layout">
@@ -77,16 +77,38 @@ details{border:1px solid var(--line);border-radius:14px;margin-top:9px;backgroun
 <div class="splitrow"><div class="splitmain"><b>Rent · S$3,400</b><div class="track"><div class="fill" style="width:100%"></div></div><div class="small muted">5 housemates · agreed room-sharing percentages</div></div></div>
 <div class="splitrow"><div class="splitmain"><b>PUB · S$470.28</b><div class="track"><div class="fill" style="width:100%"></div></div><div class="small muted">7 occupant shares · Aaron + 2 visitors = 3 shares</div></div></div>
 <div class="splitrow"><div class="splitmain"><b>Wi-Fi · S$29.99</b><div class="track"><div class="fill" style="width:100%"></div></div><div class="small muted">5 housemates only · agreed room-sharing percentages</div></div></div>
-<div class="note small" style="margin-top:16px"><b>Important rules</b><ul style="padding-left:18px;margin:7px 0 0"><li>Rent and Wi-Fi are shared by the five housemates only.</li><li>PUB is split across seven occupants; Aaron's household covers three shares.</li><li>Visitors do not pay groceries.</li><li>All December grocery and birthday receipts remain on hold until after New Year.</li></ul></div>
+<div class="note small" style="margin-top:16px"><b>Important rules</b><ul style="padding-left:18px;margin:7px 0 0"><li>Rent and Wi-Fi are shared by the five housemates only.</li><li>PUB is split across seven occupants; Aaron's household covers three shares.</li><li>Visitors do not pay groceries.</li><li>Shared groceries are divided equally among the five housemates; visitors do not contribute.</li><li>Birthday expenses are not included here and will be divided separately by four.</li></ul></div>
 </div>
 </section>
 
-<section class="section panel"><h2>Check your own computation</h2><p class="small muted">Select a name to expand the exact breakdown of rent, PUB, Wi-Fi and total payable.</p>
-<details><summary>Aaron <span style="float:right;color:#a74343">S$1,402.05</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$1,190.00</td></tr><tr><td>PUB (includes 2 visitors)</td><td class="amount">S$201.55</td></tr><tr><td>Wi-Fi</td><td class="amount">S$10.50</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$1,402.05</th></tr></tbody></table></div></details><details><summary>Badette <span style="float:right;color:#a74343">S$517.37</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$446.25</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.94</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$517.37</th></tr></tbody></table></div></details><details><summary>Gelo <span style="float:right;color:#a74343">S$967.55</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$892.50</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$7.87</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$967.55</th></tr></tbody></table></div></details><details><summary>Princess <span style="float:right;color:#a74343">S$517.37</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$446.25</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.94</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$517.37</th></tr></tbody></table></div></details><details><summary>Roel <span style="float:right;color:#147b75">S$495.93</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$425.00</td></tr><tr><td>PUB </td><td class="amount">S$67.19</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.74</td></tr><tr><th>Total own share</th><th class="amount">S$495.93</th></tr></tbody></table></div></details>
+<section class="section panel">
+<h2>🛒 Shared groceries — divided by 5</h2>
+<p class="small muted">This section is separate from rent, PUB and Wi-Fi. Five housemates share the groceries equally; Aaron's two visitors are not included. Birthday expenses are excluded.</p>
+<div class="tablewrap"><table><thead><tr><th>Receipt / purchase</th><th>Paid by</th><th class="amount">Amount</th></tr></thead><tbody>
+<tr><td>Giant Woodlands groceries (net after voucher + separate egg tray)</td><td>Roel</td><td class="amount">S$107.65</td></tr>
+<tr><td>Giant fresh eggs, 11 Dec</td><td>Roel</td><td class="amount">S$6.95</td></tr>
+<tr><td>Swe Heng Bakery, 12 Dec</td><td>Roel</td><td class="amount">S$37.80</td></tr>
+<tr><td>FairPrice mayonnaise, 9 Dec</td><td>Princess</td><td class="amount">S$6.80</td></tr>
+<tr><td>Sheng Siong groceries, 1 Dec (includes 1 tray eggs)</td><td>Roel</td><td class="amount">S$69.04</td></tr>
+<tr><th colspan="2">Total shared groceries</th><th class="amount">S$228.24</th></tr>
+</tbody></table></div>
+<div class="tablewrap" style="margin-top:14px"><table><thead><tr><th>Housemate</th><th class="amount">Equal share</th><th class="amount">Already paid</th><th class="amount">Additional to Roel</th></tr></thead><tbody>
+<tr><td>Aaron</td><td class="amount">S$45.65</td><td class="amount">—</td><td class="amount">S$45.65</td></tr>
+<tr><td>Badette</td><td class="amount">S$45.65</td><td class="amount">—</td><td class="amount">S$45.65</td></tr>
+<tr><td>Gelo</td><td class="amount">S$45.65</td><td class="amount">—</td><td class="amount">S$45.65</td></tr>
+<tr><td>Princess</td><td class="amount">S$45.65</td><td class="amount">S$6.80</td><td class="amount">S$38.85</td></tr>
+<tr><td>Roel</td><td class="amount">S$45.64</td><td class="amount">S$221.44 paid upfront</td><td class="amount">Own share</td></tr>
+<tr><th colspan="3">Grocery reimbursement due to Roel</th><th class="amount">S$175.80</th></tr>
+</tbody></table></div>
+<div class="note small" style="margin-top:12px"><b>Receipt check:</b> The Giant receipt photo is a duplicate of the previously recorded S$107.70 receipt; counted once only. The separately recorded S$4.95 egg tray is included in the S$107.65 net entry. The Sheng Siong S$4.95 egg tray is already part of its S$69.04 receipt total, not an extra charge.</div>
 </section>
-<div class="footer">December 2026 · 837 Woodlands household · Fixed bills only. Groceries and birthday expenses will be added after New Year. 💚</div>
+
+<section class="section panel"><h2>Check your own computation</h2><p class="small muted">Select a name to expand the exact breakdown of rent, PUB, Wi-Fi, grocery share and total payable.</p>
+<details><summary>Aaron <span style="float:right;color:#a74343">S$1,402.05</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$1,190.00</td></tr><tr><td>PUB (includes 2 visitors)</td><td class="amount">S$201.55</td></tr><tr><td>Wi-Fi</td><td class="amount">S$10.50</td></tr><tr><td>Groceries (÷5)</td><td class="amount">S$45.65</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$1,447.70</th></tr></tbody></table></div></details><details><summary>Badette <span style="float:right;color:#a74343">S$517.37</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$446.25</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.94</td></tr><tr><td>Groceries (÷5)</td><td class="amount">S$45.65</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$563.02</th></tr></tbody></table></div></details><details><summary>Gelo <span style="float:right;color:#a74343">S$967.55</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$892.50</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$7.87</td></tr><tr><td>Groceries (÷5)</td><td class="amount">S$45.65</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$1,013.20</th></tr></tbody></table></div></details><details><summary>Princess <span style="float:right;color:#a74343">S$517.37</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$446.25</td></tr><tr><td>PUB </td><td class="amount">S$67.18</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.94</td></tr><tr><td>Groceries (÷5)</td><td class="amount">S$45.65</td></tr><tr><td>Less: Princess already paid</td><td class="amount">-S$6.80</td></tr><tr><th>Total to pay Sir Roel</th><th class="amount">S$556.22</th></tr></tbody></table></div></details><details><summary>Roel <span style="float:right;color:#147b75">S$495.93</span></summary><div class="inside"><table><tbody><tr><td>Rent</td><td class="amount">S$425.00</td></tr><tr><td>PUB </td><td class="amount">S$67.19</td></tr><tr><td>Wi-Fi</td><td class="amount">S$3.74</td></tr><tr><td>Groceries own share (÷5)</td><td class="amount">S$45.64</td></tr><tr><th>Total own share</th><th class="amount">S$541.57</th></tr></tbody></table></div></details>
+</section>
+<div class="footer">December 2026 · 837 Woodlands household · Fixed bills plus shared groceries (÷5). Birthday expenses are separate and excluded. 💚</div>
 </main>
 <script>
-function downloadCSV(){const rows=[["Housemate","Rent (SGD)","PUB (SGD)","Wi-Fi (SGD)","Total (SGD)"],["Aaron",1190,201.55,10.50,1402.05],["Badette",446.25,67.18,3.94,517.37],["Gelo",892.50,67.18,7.87,967.55],["Princess",446.25,67.18,3.94,517.37],["Roel",425,67.19,3.74,495.93]];const csv=rows.map(r=>r.join(",")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="woodlands-december-2026-fixed-bills.csv";a.click();URL.revokeObjectURL(a.href)}
+function downloadCSV(){const rows=[["Housemate","Rent (SGD)","PUB (SGD)","Wi-Fi (SGD)","Groceries due to Roel (SGD)","Total due (SGD)"],["Aaron",1190,201.55,10.50,45.65,1447.70],["Badette",446.25,67.18,3.94,45.65,563.02],["Gelo",892.50,67.18,7.87,45.65,1013.20],["Princess",446.25,67.18,3.94,38.85,556.22],["Roel",425,67.19,3.74,45.64,541.57]];const csv=rows.map(r=>r.join(",")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="woodlands-december-2026-fixed-bills.csv";a.click();URL.revokeObjectURL(a.href)}
 </script>
 </body></html>
